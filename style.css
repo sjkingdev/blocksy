@@ -1,0 +1,115 @@
+/* style.css */
+
+#blocks-builder-container {
+    margin-top: 10px;
+}
+
+#blocks-builder-container button {
+    margin: 5px 0;
+}
+
+.row-item {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 15px;
+    background: #f9f9f9;
+    border-radius: 5px;
+}
+
+.row-item .row-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.row-item .row-controls label {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+}
+
+.blocks-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.block-item {
+    border: 1px solid #ccc;
+    padding: 8px;
+    margin-bottom: 8px;
+    background: #fff;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.block-item select,
+.block-item input {
+    padding: 2px 5px;
+    font-size: 13px;
+}
+
+.block-preview-container {
+    flex: 1 1 100%;
+    min-height: 30px;
+    margin-top: 5px;
+}
+
+.block-preview {
+    margin: 0;
+    padding: 3px;
+}
+
+.remove-block,
+.remove-row {
+    background: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 2px 6px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.add-block,
+#add-row {
+    background: #0073aa;
+    color: #fff;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.add-block:hover,
+#add-row:hover,
+.remove-block:hover,
+.remove-row:hover {
+    opacity: 0.8;
+}
+
+
+
+
+.editor-row {
+    border: 2px dashed #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+    background: #f8f9fa;
+}
+
+.editor-grid {
+    border: 1px dashed #999;
+    padding: 8px;
+    min-height: 60px;
+    background: white;
+}
+
+.editor-block {
+    background: #e9ecef;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
