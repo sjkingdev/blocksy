@@ -3,7 +3,7 @@
 Plugin Name: Classic Blocks Builder
 Description: Classic Editor page builder with Bootstrap grid, Flexbox, and live previews.
 Version: 1.3
-Author: Your Name
+Author: SEANK
 */
 
 if (!defined('ABSPATH')) exit;
